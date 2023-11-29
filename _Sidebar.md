@@ -5,7 +5,7 @@
 ### [👥| Alunos][alunos]
 
 [home]: https://github.com/guMirandaa/sqlTOnosql/wiki
-[script]: https://github.com/joaovictor1508/celebrate/wiki/Script
+[script]: https://github.com/guMirandaa/sqlTOnosql/wiki/Scripts
 [querys]: https://github.com/joaovictor1508/celebrate/wiki/Querys
 [alunos]: https://github.com/joaovictor1508/celebrate/wiki/Alunos
 
