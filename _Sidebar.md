@@ -1,11 +1,11 @@
 # Banco de Dados 📅
 ### [🏠| Início][home]
-### [🗒️| Script][script]
+### [🗒️| Scripts][scripts]
 ### [⚙️| Querys][querys]
 ### [👥| Alunos][alunos]
 
 [home]: https://github.com/guMirandaa/sqlTOnosql/wiki
-[script]: https://github.com/guMirandaa/sqlTOnosql/wiki/Script
+[scripts]: https://github.com/guMirandaa/sqlTOnosql/wiki/Scripts
 [querys]: https://github.com/guMirandaa/sqlTOnosql/wiki/Querys
 [alunos]: https://github.com/guMirandaa/sqlTOnosql/wiki/Alunos
 
