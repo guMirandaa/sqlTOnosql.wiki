@@ -12,7 +12,7 @@ Além do script para a escrita dos dados no banco, foi solicitado que escrevesse
 
 ***
 ### Detalhes do projeto
-A escolha de noSQL da dupla foi _Document Storage (MongoDB)_, uma vez que, os integrantes possuem mais familiaridade com MongoDB.  
+A escolha de noSQL da dupla foi _Document Storage (MongoDB)_, uma vez que, os integrantes possuem mais familiaridade com MongoDB.   
 As tabelas unificadas foram _classroom, sections, teaches_ e _takes_ em uma só.
 
 ***
