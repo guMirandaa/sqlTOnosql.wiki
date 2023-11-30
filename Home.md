@@ -10,4 +10,7 @@ Foi solicitado que escolhêssemos um dos bancos NoSQL visto em aula ( wide-colum
 
 Além do script para a escrita dos dados no banco, foi solicitado que escrevessemos as mesmas querys realizadas em uma atividadade feita anteriormente.
 
+A escolha de noSQL da dupla foi Document Storage (MongoDB), uma vez que, os integrantes possuem mais familiaridade com MongoDB.
+As tabelas unificadas foram 
+
 Navegue entre os tópicos pelo menu à direita.
