@@ -13,7 +13,9 @@ Além do script para a escrita dos dados no banco, foi solicitado que escrevesse
 ***
 ### Detalhes do projeto
 A escolha de noSQL da dupla foi _Document Storage (MongoDB)_, uma vez que, os integrantes possuem mais familiaridade com MongoDB.   
-As tabelas unificadas foram _classroom, sections, teaches_ e _takes_ em uma só.
+As tabelas unificadas foram _classroom, sections, teaches e takes em uma só.   
+
+O MongoDB utiliza um formato de armazenamento JSON, e decidimos agrupar as quatro tabelas mencionadas anteriormente, estabelecendo relações entre as chaves, seguindo a hierarquia de pai para filho. Iniciamos esse processo a partir da tabela "classroom", onde cada sala de aula possui suas "sections" (agrupamos essas duas devido à semelhança em sua relação), que, por sua vez, contêm informações sobre "teaches" e "takes" (agrupamos essas também devido à sua semelhança, distinguindo-se apenas pela grade). As demais tabelas foram mantidas de maneira convencional para facilitar as consultas necessárias. Em termos práticos, é como se a estrutura principal contivesse referências armazenadas em outras tabelas ou documentos, como instrutor, departamento, aluno, cursos, etc.
 
 ***
 ### O projeto
